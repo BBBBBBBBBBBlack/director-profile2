@@ -1,0 +1,1202 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>江展豪 | Nike Style Director Reel</title>
+  <meta name="description" content="江展豪导演资料网页，Nike 风格作品快剪与分类作品集。" />
+  <style>
+    :root {
+      --blue: #111111;
+      --blue-dark: #ffffff;
+      --ink: #111111;
+      --muted: #7a7a7a;
+      --white: #fff;
+      --paper: #f5f5f5;
+      --pearl: #fafafc;
+      --dark: #111111;
+      --dark-2: #1d1d1f;
+      --line: #e0e0e0;
+      --shadow-img: rgba(0, 0, 0, .22) 3px 5px 30px 0;
+      --max: 1440px;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      color: var(--ink);
+      background: var(--white);
+      font-family: "Helvetica Neue", Arial, "PingFang SC", "Microsoft YaHei", sans-serif;
+      font-size: 16px;
+      line-height: 1.5;
+      letter-spacing: 0;
+      overflow-x: hidden;
+    }
+    img { display: block; width: 100%; }
+    a { color: inherit; text-decoration: none; }
+
+    .topbar {
+      position: fixed;
+      inset: 0 0 auto;
+      z-index: 30;
+      height: 44px;
+      background: #000;
+      color: #fff;
+      font-size: 12px;
+      letter-spacing: -0.12px;
+    }
+    .topbar-inner {
+      width: min(var(--max), calc(100% - 40px));
+      height: 44px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+    .brand { font-weight: 600; }
+    .toplinks { display: flex; gap: 26px; opacity: .86; }
+
+    .subbar {
+      position: fixed;
+      top: 44px;
+      left: 0;
+      right: 0;
+      z-index: 29;
+      min-height: 52px;
+      background: rgba(245,245,247,.82);
+      backdrop-filter: saturate(180%) blur(20px);
+      border-bottom: 1px solid rgba(0,0,0,.08);
+    }
+    .subbar-inner {
+      width: min(980px, calc(100% - 40px));
+      min-height: 52px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+    .subbrand {
+      font-family: "SF Pro Display", system-ui, -apple-system, BlinkMacSystemFont, "PingFang SC", sans-serif;
+      font-size: 21px;
+      line-height: 1.19;
+      font-weight: 600;
+      white-space: nowrap;
+    }
+    .subnav { display: flex; align-items: center; gap: 16px; font-size: 14px; color: #333; }
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 44px;
+      padding: 11px 22px;
+      border-radius: 9999px;
+      background: var(--blue);
+      color: #fff;
+      transition: transform .18s ease, background-color .18s ease;
+      white-space: nowrap;
+    }
+    .pill:hover { background: #0071e3; }
+    .pill:active { transform: scale(.95); }
+    .pill.ghost { background: transparent; color: var(--blue); border: 1px solid var(--blue); }
+    .dark .pill.ghost { color: var(--blue-dark); border-color: var(--blue-dark); }
+
+    .section {
+      padding: 128px 24px 96px;
+      overflow: hidden;
+      scroll-margin-top: 96px;
+    }
+    .hero {
+      position: relative;
+      min-height: 100vh;
+      padding: 164px 24px 72px;
+      display: grid;
+      align-items: center;
+      background: #000;
+      text-align: left;
+      color: #fff;
+      overflow: hidden;
+    }
+    .hero-inner {
+      width: min(1180px, 100%);
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: minmax(0, .82fr) minmax(360px, 1.18fr);
+      gap: 38px;
+      align-items: end;
+    }
+    .hero .hero-inner {
+      opacity: 1;
+      transform: none;
+    }
+    .hero-copy { min-width: 0; }
+    .eyebrow { margin: 0 0 12px; color: var(--muted); font-size: 14px; letter-spacing: -0.224px; }
+    h1, h2, h3, p { margin: 0; }
+    h1 {
+      font-family: Impact, "Arial Black", "Helvetica Neue", Arial, "PingFang SC", sans-serif;
+      font-size: clamp(72px, 16vw, 220px);
+      line-height: .78;
+      font-weight: 900;
+      letter-spacing: -0.035em;
+      text-transform: uppercase;
+    }
+    .hero-lead {
+      max-width: 560px;
+      margin: 24px 0 0;
+      font-family: "SF Pro Display", system-ui, -apple-system, BlinkMacSystemFont, "PingFang SC", sans-serif;
+      font-size: clamp(24px, 3vw, 34px);
+      line-height: 1.2;
+      font-weight: 400;
+      letter-spacing: .196px;
+      color: #f5f5f5;
+    }
+    .hero-visual {
+      width: min(1120px, 100%);
+      margin: 48px auto 0;
+      display: grid;
+      grid-template-columns: 1.4fr .9fr;
+      gap: 14px;
+      align-items: stretch;
+    }
+    .hero-visual img {
+      height: 430px;
+      object-fit: cover;
+      background: #000;
+      box-shadow: var(--shadow-img);
+    }
+    .hero-stack { display: grid; gap: 14px; }
+    .hero-stack img { height: 208px; }
+    .cut-hero {
+      position: relative;
+      width: 100%;
+      min-height: min(62vh, 620px);
+      margin: 0;
+      display: grid;
+      grid-template-columns: 1.2fr .8fr 1fr;
+      grid-template-rows: 300px 230px;
+      gap: 8px;
+      overflow: hidden;
+      background: #111;
+    }
+    .cut-shot {
+      position: relative;
+      overflow: hidden;
+      background: #111;
+    }
+    .cut-shot img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      filter: contrast(1.14) saturate(1.05);
+      transform: scale(1.08);
+      animation: cutPulse 7s steps(2, end) infinite;
+    }
+    .cut-shot:nth-child(1) { grid-row: span 2; }
+    .cut-shot:nth-child(4) { grid-column: span 2; }
+    .cut-shot:nth-child(2) img { animation-delay: .6s; }
+    .cut-shot:nth-child(3) img { animation-delay: 1.1s; }
+    .cut-shot:nth-child(4) img { animation-delay: 1.6s; }
+    .cut-shot:nth-child(5) img { animation-delay: 2.1s; }
+    .cut-overlay {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: 28px;
+      background: linear-gradient(180deg, rgba(0,0,0,.28), rgba(0,0,0,.08) 45%, rgba(0,0,0,.62));
+      pointer-events: none;
+    }
+    .cut-label {
+      align-self: flex-start;
+      padding: 8px 14px;
+      border-radius: 999px;
+      background: #fff;
+      color: #111;
+      font-weight: 800;
+      font-size: 13px;
+      text-transform: uppercase;
+    }
+    .ticker {
+      grid-column: 1 / -1;
+      margin-top: 12px;
+      overflow: hidden;
+      white-space: nowrap;
+      border-top: 1px solid rgba(255,255,255,.25);
+      border-bottom: 1px solid rgba(255,255,255,.25);
+      color: #fff;
+      font-family: Impact, "Arial Black", sans-serif;
+      font-size: clamp(34px, 7vw, 96px);
+      line-height: 1;
+      text-transform: uppercase;
+    }
+    .ticker span {
+      display: inline-block;
+      padding: 14px 0;
+      animation: ticker 18s linear infinite;
+    }
+    @keyframes ticker {
+      from { transform: translateX(0); }
+      to { transform: translateX(-50%); }
+    }
+    @keyframes cutPulse {
+      0%, 100% { transform: scale(1.08) translate3d(0,0,0); filter: contrast(1.14) saturate(1.05); }
+      45% { transform: scale(1.18) translate3d(-2%,1%,0); filter: contrast(1.35) saturate(1.2); }
+      50% { transform: scale(1.04) translate3d(1%,-1%,0); }
+    }
+
+    .display {
+      font-family: "SF Pro Display", system-ui, -apple-system, BlinkMacSystemFont, "PingFang SC", sans-serif;
+      font-size: clamp(38px, 5vw, 64px);
+      line-height: 1.07;
+      font-weight: 600;
+      letter-spacing: -0.02em;
+    }
+    .lead {
+      margin-top: 22px;
+      font-family: "SF Pro Display", system-ui, -apple-system, BlinkMacSystemFont, "PingFang SC", sans-serif;
+      font-size: clamp(22px, 2.4vw, 28px);
+      line-height: 1.28;
+      font-weight: 400;
+      color: #333;
+    }
+    .section-head {
+      width: min(980px, 100%);
+      margin: 0 auto 56px;
+      text-align: center;
+    }
+
+    .quick { background: #fff; }
+    .quick-grid {
+      width: min(1180px, 100%);
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 18px;
+    }
+    .quick-card {
+      min-height: 520px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      border: 1px solid rgba(0,0,0,.08);
+      border-radius: 18px;
+      overflow: hidden;
+      background: var(--pearl);
+    }
+    .quick-card img { height: 300px; object-fit: cover; }
+    .quick-copy { padding: 26px; }
+    .quick-copy h3 {
+      font-size: 28px;
+      line-height: 1.12;
+      font-weight: 600;
+      letter-spacing: -0.4px;
+    }
+    .quick-copy p { margin-top: 12px; color: #333; }
+    .quick-copy a { display: inline-flex; margin-top: 20px; color: var(--blue); }
+
+    .profile { background: var(--paper); }
+    .profile-grid {
+      width: min(1180px, 100%);
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: .95fr 1.05fr;
+      gap: 72px;
+      align-items: center;
+    }
+    .profile-collage {
+      display: grid;
+      grid-template-columns: 1.05fr .95fr;
+      grid-template-rows: 260px 220px;
+      gap: 8px;
+    }
+    .profile-collage img {
+      height: 100%;
+      object-fit: cover;
+      background: #111;
+      filter: contrast(1.12) saturate(1.02);
+    }
+    .profile-collage img:first-child { grid-row: span 2; }
+    .timeline { display: grid; gap: 0; background: #fff; border: 1px solid rgba(0,0,0,.08); border-radius: 0; overflow: hidden; }
+    .time-row {
+      display: grid;
+      grid-template-columns: 128px 1fr;
+      gap: 20px;
+      padding: 24px 26px;
+      border-bottom: 1px solid var(--line);
+    }
+    .time-row:last-child { border-bottom: 0; }
+    .year { color: var(--muted); font-size: 14px; }
+    .role { font-size: 21px; font-weight: 600; line-height: 1.2; }
+    .partner-wall {
+      margin-top: 30px;
+    }
+    .partner-label {
+      margin-bottom: 12px;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: .16em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+    .partner-snapshot {
+      width: 100%;
+      display: block;
+      background: #fff;
+      border: 1px solid rgba(0,0,0,.18);
+      box-shadow: rgba(0,0,0,.08) 0 12px 32px;
+    }
+    .industry-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 12px;
+    }
+    .industry-tags span {
+      padding: 7px 12px;
+      background: #111;
+      color: #fff;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+    }
+
+    .dark { background: var(--dark); color: #fff; }
+    .dark .lead, .dark .eyebrow { color: #ccc; }
+    .feature {
+      width: min(1280px, 100%);
+      margin: 0 auto 28px;
+      display: grid;
+      grid-template-columns: 1.15fr .85fr;
+      gap: 28px;
+      align-items: stretch;
+    }
+    .feature-media { background: #000; box-shadow: var(--shadow-img); min-height: 520px; }
+    .feature-media img { height: 100%; object-fit: cover; }
+    .feature-copy {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: 18px;
+      padding: 56px;
+      background: var(--dark-2);
+    }
+    .feature-copy h3 {
+      font-family: "SF Pro Display", system-ui, -apple-system, BlinkMacSystemFont, "PingFang SC", sans-serif;
+      font-size: clamp(32px, 4vw, 52px);
+      line-height: 1.08;
+      font-weight: 600;
+      letter-spacing: -0.02em;
+    }
+    .feature-copy p { color: #ccc; }
+    .feature-copy a { color: var(--blue-dark); }
+
+    .work-grid {
+      width: min(1280px, 100%);
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 18px;
+    }
+    .work {
+      overflow: hidden;
+      border-radius: 18px;
+      background: #fff;
+      border: 1px solid rgba(0,0,0,.08);
+      cursor: pointer;
+    }
+    .dark .work { background: #2a2a2c; border-color: rgba(255,255,255,.08); }
+    .work img {
+      height: 240px;
+      object-fit: cover;
+      background: #000;
+      transition: transform .6s ease;
+    }
+    .work:hover img { transform: scale(1.035); }
+    .work-copy { padding: 22px; }
+    .work h3 { font-size: 20px; line-height: 1.2; font-weight: 600; }
+    .work p { margin-top: 8px; color: #555; font-size: 15px; }
+    .dark .work p { color: #ccc; }
+    .work a { display: inline-flex; margin-top: 14px; color: var(--blue); }
+    .dark .work a { color: var(--blue-dark); }
+    .detail-button {
+      display: inline-flex;
+      margin-top: 14px;
+      margin-right: 16px;
+      border: 0;
+      padding: 0;
+      background: transparent;
+      color: var(--blue);
+      font: inherit;
+      cursor: pointer;
+    }
+    .dark .detail-button { color: var(--blue-dark); }
+
+    .modal {
+      position: fixed;
+      inset: 0;
+      z-index: 60;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+      background: rgba(0,0,0,.48);
+      backdrop-filter: blur(18px);
+      pointer-events: none;
+    }
+    .modal.open { display: flex; pointer-events: auto; }
+    .modal-panel {
+      width: min(860px, 100%);
+      max-height: min(760px, calc(100vh - 48px));
+      overflow: auto;
+      border-radius: 18px;
+      background: #fff;
+      color: var(--ink);
+    }
+    .modal-panel img {
+      height: 360px;
+      object-fit: cover;
+      background: #000;
+      cursor: zoom-in;
+    }
+    .modal-copy { padding: 32px; }
+    .modal-copy h3 {
+      font-family: "SF Pro Display", system-ui, -apple-system, BlinkMacSystemFont, "PingFang SC", sans-serif;
+      font-size: clamp(30px, 4vw, 46px);
+      line-height: 1.08;
+      font-weight: 600;
+      letter-spacing: -0.02em;
+    }
+    .modal-copy p { margin-top: 14px; color: #333; }
+    .modal-section {
+      margin-top: 28px;
+      padding-top: 24px;
+      border-top: 1px solid var(--line);
+    }
+    .modal-section h4 {
+      margin: 0 0 12px;
+      font-size: 14px;
+      line-height: 1.29;
+      font-weight: 600;
+      color: var(--muted);
+      letter-spacing: -0.224px;
+    }
+    .modal-section ul {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      display: grid;
+      gap: 10px;
+    }
+    .modal-section li {
+      color: #333;
+      line-height: 1.47;
+    }
+    .modal-gallery {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 10px;
+      margin-top: 24px;
+    }
+    .gallery-button {
+      border: 0;
+      padding: 0;
+      background: transparent;
+      cursor: zoom-in;
+    }
+    .modal-gallery img {
+      height: 126px;
+      border-radius: 8px;
+      object-fit: cover;
+      background: #000;
+      transition: transform .24s ease, opacity .24s ease;
+    }
+    .gallery-button:hover img {
+      transform: scale(1.025);
+      opacity: .9;
+    }
+    .modal-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 22px;
+    }
+    .modal-meta span {
+      padding: 8px 13px;
+      border-radius: 999px;
+      background: var(--paper);
+      color: #333;
+      font-size: 14px;
+    }
+    .modal-actions {
+      display: flex;
+      gap: 14px;
+      flex-wrap: wrap;
+      margin-top: 26px;
+    }
+    .close {
+      position: sticky;
+      top: 0;
+      float: right;
+      width: 44px;
+      height: 44px;
+      margin: 14px;
+      border: 0;
+      border-radius: 50%;
+      background: rgba(210,210,215,.78);
+      color: var(--ink);
+      font-size: 24px;
+      line-height: 1;
+      cursor: pointer;
+    }
+    .image-viewer {
+      position: fixed;
+      inset: 0;
+      z-index: 80;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 28px;
+      background: rgba(0,0,0,.82);
+      backdrop-filter: blur(20px);
+      pointer-events: none;
+    }
+    .image-viewer.open { display: flex; pointer-events: auto; }
+    .image-viewer img {
+      max-width: min(1280px, 96vw);
+      max-height: 88vh;
+      object-fit: contain;
+      box-shadow: rgba(0,0,0,.45) 0 18px 70px;
+    }
+    .viewer-close {
+      position: fixed;
+      top: 18px;
+      right: 18px;
+      width: 44px;
+      height: 44px;
+      border: 0;
+      border-radius: 50%;
+      background: rgba(210,210,215,.78);
+      color: var(--ink);
+      font-size: 24px;
+      cursor: pointer;
+    }
+
+    .live { background: var(--paper); }
+    .live .feature-copy { background: #fff; color: var(--ink); }
+    .live .feature-copy p { color: #333; }
+    .live .feature-copy a { color: var(--blue); }
+
+    .metrics {
+      background: var(--dark-2);
+      color: #fff;
+    }
+    .metric-grid {
+      width: min(1180px, 100%);
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 1px;
+      background: rgba(255,255,255,.12);
+    }
+    .metric {
+      min-height: 220px;
+      padding: 32px 26px;
+      background: var(--dark-2);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .metric b {
+      font-family: "SF Pro Display", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+      font-size: clamp(42px, 6vw, 72px);
+      line-height: .98;
+      letter-spacing: -0.035em;
+    }
+    .metric span { color: #ccc; font-size: 15px; }
+
+    .thanks {
+      min-height: 70vh;
+      display: grid;
+      place-items: center;
+      text-align: center;
+      background: var(--paper);
+    }
+    .footer {
+      padding: 40px 24px 64px;
+      background: var(--paper);
+      color: #555;
+      font-size: 12px;
+      letter-spacing: -0.12px;
+    }
+    .footer-inner {
+      width: min(980px, 100%);
+      margin: 0 auto;
+      padding-top: 24px;
+      border-top: 1px solid var(--line);
+      display: flex;
+      justify-content: space-between;
+      gap: 24px;
+      flex-wrap: wrap;
+    }
+
+    .reveal { opacity: 0; transform: translateY(30px); transition: opacity .8s ease, transform .8s ease; }
+    .reveal.in { opacity: 1; transform: translateY(0); }
+
+    @media (max-width: 1040px) {
+      .hero-inner, .hero-visual, .quick-grid, .profile-grid, .feature { grid-template-columns: 1fr; }
+      .hero { text-align: center; }
+      .hero-lead { margin-left: auto; margin-right: auto; }
+      .cut-hero { grid-template-columns: 1fr 1fr; grid-template-rows: repeat(3, 220px); min-height: auto; }
+      .cut-shot:nth-child(1), .cut-shot:nth-child(4) { grid-column: span 1; grid-row: span 1; }
+      .work-grid, .metric-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .feature-media { min-height: 360px; }
+      .quick-card { min-height: auto; }
+    }
+    @media (max-width: 680px) {
+      body { font-size: 16px; }
+      .topbar-inner, .subbar-inner { width: calc(100% - 28px); }
+      .toplinks a:nth-child(n+2), .subnav a:not(.pill) { display: none; }
+      .subbar-inner {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) auto;
+        gap: 8px;
+      }
+      .subbrand {
+        min-width: 0;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        font-size: 17px;
+        letter-spacing: -0.2px;
+      }
+      .subnav { min-width: 0; justify-self: end; gap: 8px; }
+      .pill { min-height: 38px; padding: 8px 12px; font-size: 13px; }
+      .section { padding: 112px 18px 76px; }
+      .hero { padding: 130px 18px 56px; }
+      .hero-lead {
+        max-width: 100%;
+        font-size: 22px;
+        overflow-wrap: anywhere;
+        word-break: break-word;
+      }
+      .hero-visual { margin-top: 34px; }
+      .hero-visual img, .hero-stack img { height: 230px; }
+      .cut-hero { grid-template-columns: 1fr; grid-template-rows: repeat(5, 190px); margin-top: 28px; }
+      .cut-overlay { padding: 18px; }
+      .quick-card img, .work img { height: 220px; }
+      .profile-collage { grid-template-rows: 210px 170px; }
+      .partner-snapshot { margin-inline: auto; }
+      .time-row { grid-template-columns: 1fr; gap: 6px; }
+      .work-grid, .metric-grid { grid-template-columns: 1fr; }
+      .feature-copy { padding: 28px; }
+      .metric { min-height: 160px; }
+      .modal-gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .modal-gallery img { height: 110px; }
+    }
+  </style>
+</head>
+<body>
+  <nav class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="#top">JZH</a>
+      <div class="toplinks">
+        <a href="#ai">AI 作品</a>
+        <a href="#live">常规直播</a>
+        <a href="#shoot">拍摄制作</a>
+        <a href="#impact">数据</a>
+      </div>
+    </div>
+  </nav>
+  <nav class="subbar">
+    <div class="subbar-inner">
+      <a class="subbrand" href="#top">江展豪 Director Profile</a>
+      <div class="subnav">
+        <a href="#profile">履历</a>
+        <a href="#categories">分类</a>
+        <a class="pill" href="#categories">快速导航</a>
+      </div>
+    </div>
+  </nav>
+
+  <main id="top">
+    <section class="section hero">
+      <div class="hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow">DIRECTOR / VISUAL / AI FILM</p>
+          <h1>江展豪</h1>
+          <p class="hero-lead">把舞台调度、游戏叙事、商业影像和 AI 视觉实验，剪成能被记住的视觉事件。</p>
+        </div>
+        <div class="cut-hero" aria-label="作品快剪">
+          <div class="cut-shot"><img src="assets/ppt/slide04_02.webp" alt="F1 赛车片测试" /></div>
+          <div class="cut-shot"><img src="assets/ppt/slide13_07.webp" alt="阴阳师 XR 跨年音乐会" /></div>
+          <div class="cut-shot"><img src="assets/ppt/slide18_02.webp" alt="MLBB 新英雄上线东南亚宣传" /></div>
+          <div class="cut-shot"><img src="assets/ppt/cover_juyongguan_wall.webp" alt="居庸关长城无人机大事件" /></div>
+          <div class="cut-shot"><img src="assets/ppt/slide20_03.webp" alt="七夕龙凤大婚拍摄" /></div>
+          <div class="cut-overlay">
+            <span class="cut-label">Work Reel</span>
+            <span class="cut-label">AI / Live / Shoot</span>
+          </div>
+        </div>
+        <div class="ticker"><span>AI FILMS / XR LIVE / SHOOTING / EVENT FILMS / DIRECTOR PROFILE / AI FILMS / XR LIVE / SHOOTING / EVENT FILMS / DIRECTOR PROFILE / </span></div>
+      </div>
+    </section>
+
+    <section id="categories" class="section quick">
+      <div class="section-head reveal">
+        <p class="eyebrow">Quick Navigation</p>
+        <h2 class="display">三条路径，快速看懂作品。</h2>
+        <p class="lead">AI 作品看风格生成与影像测试；常规直播看大型内容统筹；拍摄制作看导演执行与传播结果。</p>
+      </div>
+      <div class="quick-grid">
+        <article class="quick-card reveal">
+          <img src="assets/ppt/slide03_01.webp" alt="AI 作品分类" />
+          <div class="quick-copy">
+            <h3>AI 作品</h3>
+            <p>广告片测试、类型片测试、AI 舞美、AI 分镜与数字角色。</p>
+            <a href="#ai">进入 AI 作品 ></a>
+          </div>
+        </article>
+        <article class="quick-card reveal">
+          <img src="assets/ppt/slide19_03.webp" alt="常规直播分类" />
+          <div class="quick-copy">
+            <h3>常规直播</h3>
+            <p>XR 音乐会、品牌周年庆、跨年晚会、国风盛典与赛事嘉年华。</p>
+            <a href="#live">进入常规直播 ></a>
+          </div>
+        </article>
+        <article class="quick-card reveal">
+          <img src="assets/ppt/slide16_03.webp" alt="拍摄制作分类" />
+          <div class="quick-copy">
+            <h3>拍摄制作</h3>
+            <p>角色联动宣传片、微综节目、海外营销事件、文旅活动与 TVC。</p>
+            <a href="#shoot">进入拍摄制作 ></a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="profile" class="section profile">
+      <div class="profile-grid">
+        <div class="profile-collage reveal">
+          <img src="assets/ppt/slide04_01.webp" alt="&#27743;&#23637;&#35946;&#23548;&#28436;&#32918;&#20687;" />
+          <img src="assets/ppt/slide02_07.webp" alt="&#23548;&#28436;&#20316;&#21697;&#29616;&#22330;&#21512;&#38598;" />
+          <img src="assets/ppt/slide02_08.webp" alt="&#27963;&#21160;&#19982;&#25293;&#25668;&#29616;&#22330;&#21512;&#38598;" />
+        </div>
+        <div class="reveal">
+          <p class="eyebrow">Profile</p>
+          <h2 class="display">&#20174;&#33310;&#36424;&#32534;&#23548;&#65292;&#21040;&#28436;&#20986;&#23548;&#28436;&#65292;&#20877;&#21040;&#35270;&#35273;&#23548;&#28436;&#12290;</h2>
+          <p class="lead">&#26381;&#21153;&#28216;&#25103;&#12289;&#30452;&#25773;&#12289;&#24555;&#28040;&#12289;&#26102;&#23578;&#12289;&#25991;&#26053;&#31561;&#20869;&#23481;&#22330;&#26223;&#65292;&#23436;&#25104;&#24191;&#21578;&#29255;&#12289;&#21019;&#24847;&#35270;&#39057;&#12289;&#27867;&#23089;&#20048;&#39033;&#30446;&#19982;&#22823;&#22411;&#30452;&#25773;&#20869;&#23481;&#12290;</p>
+          <div class="partner-wall" aria-label="&#21512;&#20316;&#20851;&#31995;">
+            <p class="partner-label">Partners / IP Works</p>
+            <img class="partner-snapshot" src="assets/ppt/partner_brand_wall.webp" alt="&#21512;&#20316;&#21697;&#29260;&#19982;&#39033;&#30446;&#22270;&#26631;&#30697;&#38453;" />
+            <div class="industry-tags">
+              <span>&#28216;&#25103;</span><span>&#30452;&#25773;</span><span>&#24555;&#28040;</span><span>&#26102;&#23578;</span><span>&#25991;&#26053;</span>
+            </div>
+          </div>
+          <div class="timeline" style="margin-top: 32px;">
+            <div class="time-row"><span class="year">2015-2018</span><span class="role">&#33310;&#36424;&#32534;&#23548;</span></div>
+            <div class="time-row"><span class="year">2018-2021</span><span class="role">&#33410;&#30446;&#21019;&#24847;&#32534;&#23548; &amp; &#28436;&#20986;&#23548;&#28436;</span></div>
+            <div class="time-row"><span class="year">2021-&#33267;&#20170;</span><span class="role">&#33410;&#30446;&#21019;&#24847; &amp; &#35270;&#35273;&#23548;&#28436;</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="ai" class="section dark">
+      <div class="section-head reveal">
+        <p class="eyebrow">Category 01</p>
+        <h2 class="display">AI 作品。</h2>
+        <p class="lead">用 AI 作为前期影像提案工具，也作为风格测试和叙事验证工具。</p>
+      </div>
+      <div class="feature reveal">
+        <div class="feature-media"><img src="assets/ppt/slide04_02.webp" alt="小布开赛车 F1 赛车片测试" /></div>
+        <div class="feature-copy">
+          <p class="eyebrow">Hero Work</p>
+          <h3>《小布开赛车》F1 赛车片测试</h3>
+          <p>用赛车、车手、车库和速度感镜头构建一条高完成度 AI 影像测试路径。</p>
+          <a href="https://www.bilibili.com/video/BV1Cg6qBkEy1/" target="_blank" rel="noreferrer">观看视频 ></a>
+        </div>
+      </div>
+      <div class="work-grid">
+        <article class="work reveal"><img src="assets/ppt/slide05_03.webp" alt="SK-II 护肤产品广告片测试" /><div class="work-copy"><h3>SK-II 护肤产品广告片测试</h3><p>护肤产品质感、肌理、微距与人物情绪的广告影像测试。</p><a href="https://www.bilibili.com/video/BV1cL6qBuEi4/" target="_blank" rel="noreferrer">播放 ></a></div></article>
+        <article class="work reveal"><img src="assets/ppt/slide06_02.webp" alt="AI 港产片测试" /><div class="work-copy"><h3>用 AI 手搓港产片测试</h3><p>以类型片气质验证场景、人物与动作调度。</p><a href="https://www.bilibili.com/video/BV1gR6iBXEZr/" target="_blank" rel="noreferrer">播放 ></a></div></article>
+        <article class="work reveal"><img src="assets/ppt/slide07_01.webp" alt="麦当劳广告片测试" /><div class="work-copy"><h3>麦当劳广告片测试</h3><p>品牌、产品与生活场景的商业广告测试。</p><a href="https://www.bilibili.com/video/BV1Wg6qBkEgb/" target="_blank" rel="noreferrer">播放 ></a></div></article>
+        <article class="work reveal"><img src="assets/ppt/slide10_01.webp" alt="AI 舞美设计" /><div class="work-copy"><h3>AI 舞美设计</h3><p>用 AI 快速生成舞台空间、灯光氛围和视觉方案。</p></div></article>
+        <article class="work reveal"><img src="assets/ppt/slide11_02.webp" alt="AI 分镜" /><div class="work-copy"><h3>AI 分镜</h3><p>以镜头画面辅助前期沟通和拍摄预演。</p></div></article>
+        <article class="work reveal"><img src="assets/ppt/slide03_08.webp" alt="AI 数字角色视觉" /><div class="work-copy"><h3>AI 数字角色</h3><p>数字人、角色设定与世界观视觉测试。</p></div></article>
+      </div>
+    </section>
+
+    <section id="live" class="section live">
+      <div class="section-head reveal">
+        <p class="eyebrow">Category 02</p>
+        <h2 class="display">常规直播。</h2>
+        <p class="lead">大型活动不是单个节目，而是从内容策划、舞台、拍摄、直播到传播的完整系统。</p>
+      </div>
+      <div class="feature reveal">
+        <div class="feature-media"><img src="assets/ppt/slide13_07.webp" alt="阴阳师 XR 跨年音乐会" /></div>
+        <div class="feature-copy">
+          <p class="eyebrow">XR Live</p>
+          <h3>《阴阳师》XR 跨年音乐会</h3>
+          <p>以 XR 技术为核心，高度还原游戏主题场景，搭配新老曲风、音乐元素和角色人物故事，打造内容生态的音乐盛宴。</p>
+          <a href="https://www.bilibili.com/bangumi/play/ep723036" target="_blank" rel="noreferrer">观看项目 ></a>
+        </div>
+      </div>
+      <div class="work-grid">
+        <article class="work reveal"><img src="assets/ppt/slide15_02.webp" alt="八周年庆典" /><div class="work-copy"><h3>八周年庆典</h3><p>虚拟游戏与现实无缝衔接，通过 XR 虚拟拍摄游历长安、乘梦起航。</p><a href="https://www.bilibili.com/video/BV1Cv4y157p6/" target="_blank" rel="noreferrer">播放 ></a></div></article>
+        <article class="work reveal"><img src="assets/ppt/slide19_09.webp" alt="梦幻西游嘉年华跨年晚会" /><div class="work-copy"><h3>梦幻西游嘉年华跨年晚会</h3><p>90 分钟晚会内容策划、录制、后期、直播推流与跨平台同步直播。</p></div></article>
+        <article class="work reveal"><img src="assets/ppt/cover_nishuihan.webp" alt="逆水寒国风盛典" /><div class="work-copy"><h3>逆水寒国风盛典</h3><p>年度国风盛典，融合舞台直播、线下活动运营与节目后期制作。</p></div></article>
+        <article class="work reveal"><img src="assets/ppt/slide23_06.webp" alt="梦幻西游赛事嘉年华" /><div class="work-copy"><h3>梦幻西游赛事嘉年华</h3><p>综艺式造节、高品质赛事展现与 AR 万人虚拟战场。</p></div></article>
+      </div>
+    </section>
+
+    <section id="shoot" class="section dark">
+      <div class="section-head reveal">
+        <p class="eyebrow">Category 03</p>
+        <h2 class="display">拍摄制作。</h2>
+        <p class="lead">从创意概述、场景设置、动作设计，到摄制和传播效果，完成可执行的内容生产。</p>
+      </div>
+      <div class="feature reveal">
+        <div class="feature-media"><img src="assets/ppt/slide16_03.webp" alt="新角色联动花样游泳双胞胎世界冠军拍摄现场" /></div>
+        <div class="feature-copy">
+          <p class="eyebrow">Selected Shoot</p>
+          <h3>新角色联动郭吉勇 & 花样游泳双胞胎世界冠军</h3>
+          <p>以镜面与水面反射、布艺绸缎置景和高难度双人动作，诠释影精灵与骨精灵一体两面的命运。</p>
+          <a href="https://www.bilibili.com/video/BV1Cv4y157p6/" target="_blank" rel="noreferrer">观看项目 ></a>
+        </div>
+      </div>
+      <div class="work-grid">
+        <article class="work reveal"><img src="assets/ppt/slide17_02.webp" alt="瓶啥超能力" /><div class="work-copy"><h3>瓶啥超能力</h3><p>微博电竞 x 王者荣耀微综节目，完成内容策划、拍摄与制作。</p><a href="https://v.youku.com/v_show/id_XNjEwMjk1MDI2NA==.html?s=daee81de43ba475f8856" target="_blank" rel="noreferrer">播放 ></a></div></article>
+        <article class="work reveal"><img src="assets/ppt/slide18_02.webp" alt="MLBB 新英雄上线东南亚宣传" /><div class="work-copy"><h3>MLBB 新英雄上线东南亚宣传</h3><p>角色宣传片、短视频、AR 贴纸和线下大事件整合营销。</p><a href="https://www.youtube.com/watch?v=9Py-oUbLOYE" target="_blank" rel="noreferrer">播放 ></a></div></article>
+        <article class="work reveal"><img src="assets/ppt/slide20_03.webp" alt="七夕龙凤大婚拍摄" /><div class="work-copy"><h3>七夕龙凤大婚拍摄</h3><p>游戏与苏州耦园文旅联动，完成内容策划、直播拍摄和后期制作。</p><a href="https://www.bilibili.com/video/BV1rS421976X/" target="_blank" rel="noreferrer">播放 ></a></div></article>
+        <article class="work reveal"><img src="assets/ppt/cover_juyongguan_wall.webp" alt="居庸关长城无人机大事件" /><div class="work-copy"><h3>居庸关长城无人机大事件</h3><p>无人机与居庸关点亮仪式，完成玩家寄语和 20 周年事件视频。</p><a href="https://www.bilibili.com/video/BV1a94y1T7DW/" target="_blank" rel="noreferrer">播放 ></a></div></article>
+        <article class="work reveal"><img src="assets/ppt/slide24_02.webp" alt="明星类 TVC" /><div class="work-copy"><h3>明星类 TVC</h3><p>品牌片、赛事宣传片与商业影像制作。</p></div></article>
+        <article class="work reveal"><img src="assets/ppt/slide24_03.webp" alt="TVC 拍摄制作" /><div class="work-copy"><h3>补充作品</h3><p>剑三、BH 护肝片、女王节等更多拍摄与制作项目。</p></div></article>
+      </div>
+    </section>
+
+    <section id="impact" class="section metrics">
+      <div class="section-head reveal">
+        <p class="eyebrow">Impact</p>
+        <h2 class="display">作品最终要被看见。</h2>
+        <p class="lead">以下数据来自原导演资料，保留原始表达口径。</p>
+      </div>
+      <div class="metric-grid reveal">
+        <div class="metric"><b>6亿+</b><span>MLBB 全球话题传播</span></div>
+        <div class="metric"><b>5亿</b><span>梦幻西游嘉年华全网传播总曝光量</span></div>
+        <div class="metric"><b>3001W</b><span>新角色联动视频观看</span></div>
+        <div class="metric"><b>6000万+</b><span>逆水寒国风盛典线上观看玩家</span></div>
+        <div class="metric"><b>1.56亿</b><span>梦幻西游全网视频节目播放量</span></div>
+        <div class="metric"><b>1000W+</b><span>MLBB 全网播放量</span></div>
+        <div class="metric"><b>92%+</b><span>逆水寒玩家满意度</span></div>
+        <div class="metric"><b>8000万</b><span>赛事嘉年华直播观看量</span></div>
+      </div>
+    </section>
+
+    <section class="section thanks">
+      <div class="reveal">
+        <p class="eyebrow">Director Profile</p>
+        <h2 class="display">THANKS</h2>
+        <p class="lead">江展豪 | 节目创意 & 视觉导演</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <span>Visual materials are extracted from the provided PPTX and reorganized into a web portfolio.</span>
+      <span>Apple-inspired: quiet chrome, large imagery, low density, system typography, single blue accent.</span>
+    </div>
+  </footer>
+
+  <div class="modal" id="caseModal" aria-hidden="true">
+    <div class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="close" type="button" aria-label="关闭">×</button>
+      <img id="modalImage" alt="" />
+      <div class="modal-copy">
+        <p class="eyebrow" id="modalCategory">Case Detail</p>
+        <h3 id="modalTitle"></h3>
+        <p id="modalText"></p>
+        <div class="modal-gallery" id="modalGallery"></div>
+        <div id="modalSections"></div>
+        <div class="modal-meta" id="modalMeta"></div>
+        <div class="modal-actions" id="modalActions"></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="image-viewer" id="imageViewer" aria-hidden="true">
+    <button class="viewer-close" type="button" aria-label="关闭大图">×</button>
+    <img id="viewerImage" alt="" />
+  </div>
+
+  <script>
+    const details = {
+      "SK-II 护肤产品广告片测试": {
+        category: "AI 作品",
+        summary: "SK-II 护肤产品广告片测试，用 AI 快速验证护肤品广告的视觉质感、微距肌理、人物情绪和商业片调性。",
+        gallery: ["assets/ppt/slide05_01.webp", "assets/ppt/slide05_02.webp", "assets/ppt/slide05_03.webp", "assets/ppt/slide05_04.webp", "assets/ppt/slide05_05.webp", "assets/ppt/slide05_06.webp"],
+        sections: [
+          ["项目内容", ["AI 护肤产品广告片测试", "围绕产品质感、肌理细节、红色视觉记忆点和人物状态建立广告片画面方向。"]],
+          ["视频链接", ["https://www.bilibili.com/video/BV1cL6qBuEi4/"]]
+        ],
+        tags: ["AI 广告测试", "产品质感", "商业影像"]
+      },
+      "用 AI 手搓港产片测试": {
+        category: "AI 作品",
+        summary: "类型片方向测试，重点验证港产片氛围、人物状态、城市环境和镜头叙事是否能通过 AI 形成统一影像风格。",
+        gallery: ["assets/ppt/slide06_02.webp", "assets/ppt/slide06_03.webp", "assets/ppt/slide06_04.webp", "assets/ppt/slide06_05.webp", "assets/ppt/slide06_06.webp", "assets/ppt/slide06_07.webp"],
+        sections: [
+          ["项目内容", ["用 AI 手搓港产片测试", "以类型片语境组织场景、人物和动作气质，快速探索故事片质感。"]],
+          ["视频链接", ["https://www.bilibili.com/video/BV1gR6iBXEZr/"]]
+        ],
+        tags: ["类型片", "AI 影像", "镜头调度"]
+      },
+      "麦当劳广告片测试": {
+        category: "AI 作品",
+        summary: "麦当劳广告片测试，用 AI 验证品牌广告在产品、城市生活、门店空间和人物行动之间的视觉叙事。",
+        gallery: ["assets/ppt/slide07_01.webp", "assets/ppt/slide07_02.webp", "assets/ppt/slide07_03.webp", "assets/ppt/slide07_05.webp", "assets/ppt/slide07_06.webp"],
+        sections: [
+          ["项目内容", ["麦当劳广告片测试", "围绕快消品牌语境，完成产品、场景、人物和广告氛围的影像方向测试。"]],
+          ["视频链接", ["https://www.bilibili.com/video/BV1Wg6qBkEgb/"]]
+        ],
+        tags: ["品牌广告", "AI 测试", "快消"]
+      },
+      "AI 舞美设计": {
+        category: "AI 作品",
+        summary: "AI 舞美设计，用于前期快速生成舞台空间、灯光氛围、屏幕内容和整体视觉方案，提升沟通效率。",
+        gallery: ["assets/ppt/slide10_01.webp", "assets/ppt/slide10_02.webp", "assets/ppt/slide10_03.webp", "assets/ppt/slide10_04.webp", "assets/ppt/slide10_05.webp", "assets/ppt/slide10_06.webp", "assets/ppt/slide10_08.webp"],
+        sections: [
+          ["项目内容", ["AI 舞美设计", "围绕舞台空间、灯光气氛、屏幕内容和观演关系做视觉方向生成。"]],
+          ["应用方式", ["用于项目前期提案、舞美氛围探索、导演与舞美团队沟通、直播舞台视觉预演。"]]
+        ],
+        tags: ["舞美", "灯光", "视觉方案"]
+      },
+      "AI 分镜": {
+        category: "AI 作品",
+        summary: "AI 分镜，用镜头画面辅助创意沟通、拍摄预演和执行拆解，让前期想法更快进入可讨论状态。",
+        gallery: ["assets/ppt/slide11_02.webp", "assets/ppt/slide11_03.webp", "assets/ppt/slide11_04.webp"],
+        sections: [
+          ["项目内容", ["AI 分镜", "以图像方式呈现镜头构图、场景氛围、道具关系和运动节奏。"]],
+          ["应用方式", ["服务创意提案、拍摄预演、镜头拆解、后期剪辑方向沟通。"]]
+        ],
+        tags: ["分镜", "预演", "前期"]
+      },
+      "AI 数字角色": {
+        category: "AI 作品",
+        summary: "AI 数字角色与数字人形象探索，围绕角色设定、世界观视觉和人物造型做快速发散。",
+        gallery: ["assets/ppt/slide03_03.webp", "assets/ppt/slide03_04.webp", "assets/ppt/slide03_05.webp", "assets/ppt/slide03_07.webp", "assets/ppt/slide03_08.webp", "assets/ppt/slide03_09.webp", "assets/ppt/slide03_10.webp"],
+        sections: [
+          ["项目内容", ["AI 数字人-布布", "数字角色、人物造型、世界观氛围和角色视觉方向探索。"]],
+          ["相关方向", ["AI 制片", "AI 数字人", "AI 角色设定"]]
+        ],
+        tags: ["数字角色", "设定", "世界观"]
+      },
+      "八周年庆典": {
+        category: "常规直播",
+        summary: "八周年庆典：虚拟游戏与现实无缝衔接。用视觉艺术语言表达科技与游戏的相融，通过 XR 虚拟拍摄技术，游历长安，乘梦起航，星海无界。",
+        gallery: ["assets/ppt/slide15_02.webp", "assets/ppt/slide15_04.webp", "assets/ppt/slide15_05.webp", "assets/ppt/slide15_06.webp", "assets/ppt/slide15_07.webp", "assets/ppt/slide15_08.webp", "assets/ppt/slide15_09.webp", "assets/ppt/slide15_10.webp"],
+        sections: [
+          ["项目概述", ["虚拟游戏与现实无缝衔接。", "用视觉艺术语言表达科技与游戏的相融，通过 XR 虚拟拍摄技术，游历长安，乘梦起航，星海无界。"]],
+          ["视频链接", ["https://www.bilibili.com/video/BV1Cv4y157p6/?spm_id_from=333.337.search-card.all.click&vd_source=8aa0bb72d085aa26413daf785b5af7fe"]]
+        ],
+        tags: ["XR", "周年庆", "直播内容"]
+      },
+      "梦幻西游嘉年华跨年晚会": {
+        category: "常规直播",
+        summary: "完成 90 分钟晚会内容策划、录制和后期制作、直播推流。服务于梦幻专属音乐定制，联合非遗内容、明星矩阵和十八种国风舞美组合，打造极致视听体验。",
+        gallery: ["assets/ppt/slide19_02.webp", "assets/ppt/slide19_03.webp", "assets/ppt/slide19_04.webp", "assets/ppt/slide19_05.webp", "assets/ppt/slide19_06.webp", "assets/ppt/slide19_08.webp", "assets/ppt/slide19_09.webp", "assets/ppt/slide19_10.webp"],
+        sections: [
+          ["项目概述", ["完成 90 分钟晚会内容策划、录制和后期制作、直播推流。", "服务于梦幻专属音乐定制，联合众多非遗内容，集明星矩阵，一个舞台十八种国风舞美组合，打造极致视听体验。", "首创交互式游戏爆料，开播前开启长达 25 天的超长线晚会预热传播，播放期间横跨抖音、微博等 41 个直播间同步直播，卫视级别拍摄。"]],
+          ["传播数据", ["5 亿：全网传播总曝光量", "1.56 亿：全网视频节目播放量", "3.2 亿：微博话题阅读增长", "200W：直播观看曝光量"]]
+        ],
+        tags: ["90 分钟晚会", "直播推流", "5 亿曝光"]
+      },
+      "逆水寒国风盛典": {
+        category: "常规直播",
+        summary: "《逆水寒》2023-2024 年度国风盛典，完成盛典内容策划、舞台直播、线下活动运营和纯享节目后期制作，服务年度嘉年华内容制作。",
+        gallery: ["assets/ppt/cover_nishuihan.webp", "assets/ppt/slide22_01.webp", "assets/ppt/slide22_03.webp"],
+        sections: [
+          ["项目概述", ["完成盛典内容策划、舞台直播、线下活动运营和纯享节目后期制作，服务于年度嘉年华内容制作。", "2023 年为首届品牌嘉年华，为玩家打造一场同门真心喜爱的晚会，将会呼吸的江湖气息更多元地展示给所有玩家。", "2024 年为玩家带来豪华且国风味十足的线下体验，三大商圈国风打卡、X11 联动快闪店、灯光秀城市大屏以及国风音乐会，每一个地点都拥有不同打卡体验。"]],
+          ["传播数据", ["报名到场玩家 1500+", "线上观看玩家 6000 万+", "玩家满意度超 92%"]],
+          ["播放链接", ["https://search.bilibili.com/all?vt=89573255&keyword=%E5%B0%8F%E5%AF%92%E5%9B%BD%E9%A3%8E%E8%8A%82&from_source=webtop_search&spm_id_from=333.788&search_source=5"]]
+        ],
+        tags: ["6000 万+观看", "92%+满意度", "国风盛典"]
+      },
+      "梦幻西游赛事嘉年华": {
+        category: "常规直播",
+        summary: "《梦幻西游》电脑版赛事嘉年华，通过综艺式造节效果、高品质赛事展现以及营销事件，定制化赛事节日。",
+        gallery: ["assets/ppt/slide23_02.webp", "assets/ppt/slide23_03.webp", "assets/ppt/slide23_04.webp", "assets/ppt/slide23_05.webp", "assets/ppt/slide23_06.webp", "assets/ppt/slide23_07.webp", "assets/ppt/slide23_08.webp", "assets/ppt/slide23_09.webp", "assets/ppt/slide23_10.webp"],
+        sections: [
+          ["项目概述", ["通过综艺式的造节效果、高品质赛事的展现以及营销事件，定制化赛事节日。", "使用 AR 技术打造业内首个万人虚拟战场，将赛事声量扩大，打造用户的社交货币，掀起游戏社交热潮。"]],
+          ["传播数据", ["提升 100+ 核心用户粘性", "8000 万直播观看量", "+700 万抖音播放量"]]
+        ],
+        tags: ["AR 虚拟战场", "8000 万观看", "赛事内容"]
+      },
+      "瓶啥超能力": {
+        category: "拍摄制作",
+        summary: "《瓶啥超能力》微博电竞 x 王者荣耀微综节目，完成节目内容策划、拍摄与制作，服务平台针对游戏目标人群的内容制作。",
+        gallery: ["assets/ppt/slide17_02.webp", "assets/ppt/slide17_03.webp", "assets/ppt/slide17_04.webp", "assets/ppt/slide17_05.webp", "assets/ppt/slide17_06.webp"],
+        sections: [
+          ["项目概述", ["完成节目内容策划、拍摄与制作，服务于平台针对游戏目标人群内容制作。", "该微综于优酷出品，2023 年 9 月底首播，每周一期，共 26 期。", "由 KPL 解说门面瓶子、黄超组成的电竞男团邀请好朋友们一起聚会，吃喝玩乐侃大山，趣味游戏，花式整活。"]],
+          ["播放链接", ["https://v.youku.com/v_show/id_XNjEwMjk1MDI2NA==.html?s=daee81de43ba475f8856"]]
+        ],
+        tags: ["微综", "拍摄制作", "游戏内容"]
+      },
+      "MLBB 新英雄上线东南亚宣传": {
+        category: "拍摄制作",
+        summary: "完成摄制角色宣传片和系列短视频，服务新英雄上线东南亚整合营销，以 Cici Dance、TikTok AR 贴纸和线下事件炒高 Cici 全网热度。",
+        gallery: ["assets/ppt/slide18_02.webp", "assets/ppt/slide18_03.webp", "assets/ppt/slide18_05.webp"],
+        sections: [
+          ["项目概述", ["完成摄制角色宣传片和系列短视频，服务于新英雄上线东南亚整合营销。", "以 Cici Dance 和 TikTok AR 贴纸互动炒高 Cici 全网热度。", "以 Cici 闯进吉隆坡漫展、吉隆坡快乐巡游、吉隆坡塔巨型点亮仪式，打造 MLBB 新英雄 Cici 走进现实的线下大事件。"]],
+          ["传播数据", ["6 亿+：全球话题传播", "1000W+：全网播放量", "3 国：马来西亚 / 印尼 / 菲律宾", "4 大平台：TikTok / Facebook / Instagram / YouTube"]],
+          ["播放链接", ["https://www.youtube.com/watch?v=9Py-oUbLOYE&list=PLr2FHwE6ZSR_4ekMGqn0Iog5Zyk-0rOOE"]]
+        ],
+        tags: ["6 亿+话题", "1000W+播放", "东南亚营销"]
+      },
+      "七夕龙凤大婚拍摄": {
+        category: "拍摄制作",
+        summary: "完成内容策划、直播拍摄、现场纪实平面和视频后期制作，服务《梦幻西游》电脑版与苏州耦园深度联动。",
+        gallery: ["assets/ppt/slide20_03.webp", "assets/ppt/slide20_04.webp", "assets/ppt/slide20_08.webp", "assets/ppt/slide20_07.webp", "assets/ppt/slide20_05.webp", "assets/ppt/slide20_01.webp", "assets/ppt/slide20_06.webp"],
+        sections: [
+          ["项目概述", ["完成内容策划、直播拍摄、现场纪实平面和视频后期制作。", "服务《梦幻西游》电脑版与苏州耦园深度联动，游戏玩家身穿七夕锦衣进行七夕玩家集体婚礼特别活动。", "整场婚礼按照中式传统婚礼仪式进行，布置搭建契合园林风格，融入中式婚礼元素与游戏重点元素，打造突破次元的梦幻大婚，触达玩家内心。"]],
+          ["现场体验", ["高颜值 coser 化身游戏经典角色送祝福。", "新郎同款梦幻过三关可体验。", "精美消暑周边可领取，给游客带来极致游园体验。"]],
+          ["播放链接", ["https://www.bilibili.com/video/BV1rS421976X/?spm_id_from=333.337.search-card.all.click"]]
+        ],
+        tags: ["文旅联动", "直播拍摄", "后期制作"]
+      },
+      "居庸关长城无人机大事件": {
+        category: "拍摄制作",
+        summary: "《梦幻西游》手游居庸关长城无人机大事件视频，完成视频策划、拍摄及后期制作，服务 20 周年玩家大事件。",
+        gallery: ["assets/ppt/cover_juyongguan_wall.webp", "assets/ppt/slide21_02.webp"],
+        sections: [
+          ["项目概述", ["完成视频策划、拍摄及后期制作，服务于 20 周年玩家大事件。", "将玩家寄语结合无人机 + 居庸关点亮，共同谱写梦幻之路。", "沉睡的巨龙在长城延绵中慢慢苏醒，梦幻的祝福在长城上空悄然绽放，上千架无人机进行定制震撼的长城点亮仪式，上演放飞玩家寄语的惊艳表演。"]],
+          ["播放链接", ["https://www.bilibili.com/video/BV1a94y1T7DW/?spm_id_from=333.337.search-card.all.click&vd_source=8aa0bb72d085aa26413daf785b5af7fe"]]
+        ],
+        tags: ["无人机", "长城点亮", "玩家事件"]
+      },
+      "明星类 TVC": {
+        category: "拍摄制作",
+        summary: "明星类 TVC 与品牌商业影像制作，覆盖赛事宣传片、品牌片、节日礼盒视频等补充项目。",
+        gallery: ["assets/ppt/slide24_02.webp", "assets/ppt/slide24_03.webp", "assets/ppt/slide24_04.webp"],
+        sections: [
+          ["项目列表", ["2024 年 4 月 剑三-赛前宣传片", "2025 年 4 月剑网 3_侠路竞英雄主宣片", "BH 护肝片七夕礼盒视频", "BH 女王节横版", "bh-横版完整版"]],
+          ["链接", ["https://pan.baidu.com/s/1tU1m1jdyR5vKVCQ3kvMtVA?pwd=fxn1", "https://pan.baidu.com/s/1PSQ317xyyg9v61wLCGjpSQ?pwd=stqk", "https://pan.baidu.com/s/12TOT1sRjYqCEksEMIdGP8A?pwd=dete", "https://pan.baidu.com/s/1fSdsAo_TWD01ffQfz8jZ4g?pwd=t3ps", "https://pan.baidu.com/s/1KnBkce_kbG-d56rPSBokpQ?pwd=grtt"]]
+        ],
+        tags: ["TVC", "明星类", "商业影像"]
+      },
+      "补充作品": {
+        category: "拍摄制作",
+        summary: "补充作品包含赛事宣传片、明星类 TVC、AI 制片和品牌类视频，用于展示更宽的制作覆盖面。",
+        gallery: ["assets/ppt/slide24_03.webp", "assets/ppt/slide24_04.webp", "assets/ppt/slide24_02.webp"],
+        sections: [
+          ["项目方向", ["赛事宣传片", "明星类 TVC", "AI 制片", "品牌类商业视频"]],
+          ["链接", ["2024 年 4 月 剑三-赛前宣传片：https://pan.baidu.com/s/1tU1m1jdyR5vKVCQ3kvMtVA?pwd=fxn1", "BH 护肝片七夕礼盒视频：https://pan.baidu.com/s/12TOT1sRjYqCEksEMIdGP8A?pwd=dete", "bh-横版完整版：https://pan.baidu.com/s/1KnBkce_kbG-d56rPSBokpQ?pwd=grtt", "BH 女王节横版：https://pan.baidu.com/s/1fSdsAo_TWD01ffQfz8jZ4g?pwd=t3ps"]]
+        ],
+        tags: ["赛事宣传片", "品牌片", "更多作品"]
+      }
+    };
+    const modal = document.querySelector("#caseModal");
+    const modalImage = document.querySelector("#modalImage");
+    const modalCategory = document.querySelector("#modalCategory");
+    const modalTitle = document.querySelector("#modalTitle");
+    const modalText = document.querySelector("#modalText");
+    const modalGallery = document.querySelector("#modalGallery");
+    const modalSections = document.querySelector("#modalSections");
+    const modalMeta = document.querySelector("#modalMeta");
+    const modalActions = document.querySelector("#modalActions");
+    const imageViewer = document.querySelector("#imageViewer");
+    const viewerImage = document.querySelector("#viewerImage");
+    const viewerClose = document.querySelector(".viewer-close");
+    function openImageViewer(src, alt) {
+      viewerImage.src = src;
+      viewerImage.alt = alt || "案例大图";
+      imageViewer.classList.add("open");
+      imageViewer.setAttribute("aria-hidden", "false");
+    }
+    function closeImageViewer() {
+      imageViewer.classList.remove("open");
+      imageViewer.setAttribute("aria-hidden", "true");
+    }
+    function openCaseDetail(card, title) {
+      const detail = details[title];
+      if (!detail) return;
+      modalImage.src = detail.gallery?.[0] || card.querySelector("img").src;
+      modalImage.alt = card.querySelector("img").alt;
+      modalCategory.textContent = detail.category;
+      modalTitle.textContent = title;
+      modalText.textContent = detail.summary;
+      modalGallery.innerHTML = (detail.gallery || []).slice(1).map((src, index) => `
+        <button class="gallery-button" type="button" data-src="${src}" aria-label="放大查看 ${title} 详情图 ${index + 1}">
+          <img src="${src}" alt="${title} 详情图 ${index + 1}" />
+        </button>
+      `).join("");
+      modalSections.innerHTML = (detail.sections || []).map(([heading, items]) => `
+        <section class="modal-section">
+          <h4>${heading}</h4>
+          <ul>${items.map((item) => `<li>${item}</li>`).join("")}</ul>
+        </section>
+      `).join("");
+      modalMeta.innerHTML = detail.tags.map((tag) => `<span>${tag}</span>`).join("");
+      const link = card.querySelector("a");
+      modalActions.innerHTML = link ? `<a class="pill" href="${link.href}" target="_blank" rel="noreferrer">播放视频</a>` : "";
+      modal.classList.add("open");
+      modal.setAttribute("aria-hidden", "false");
+    }
+    document.querySelectorAll(".work").forEach((card) => {
+      const title = card.querySelector("h3")?.textContent?.trim();
+      if (!title || !details[title]) return;
+      const copy = card.querySelector(".work-copy");
+      const button = document.createElement("button");
+      button.className = "detail-button";
+      button.type = "button";
+      button.textContent = "查看详情 >";
+      button.dataset.title = title;
+      copy.insertBefore(button, copy.querySelector("a"));
+      button.addEventListener("click", () => openCaseDetail(card, title));
+    });
+    document.addEventListener("click", (event) => {
+      const button = event.target.closest(".detail-button");
+      const card = button?.closest(".work") || event.target.closest(".work");
+      if (!card) return;
+      if (event.target.closest(".work a")) return;
+      const title = button?.dataset.title || card.querySelector("h3")?.textContent?.trim();
+      if (card && title) openCaseDetail(card, title);
+    });
+    modalImage.addEventListener("click", () => openImageViewer(modalImage.src, modalImage.alt));
+    modalGallery.addEventListener("click", (event) => {
+      const button = event.target.closest(".gallery-button");
+      if (!button) return;
+      const img = button.querySelector("img");
+      openImageViewer(button.dataset.src, img?.alt);
+    });
+    function closeModal() {
+      modal.classList.remove("open");
+      modal.setAttribute("aria-hidden", "true");
+    }
+    document.querySelector(".close").addEventListener("click", closeModal);
+    viewerClose.addEventListener("click", closeImageViewer);
+    imageViewer.addEventListener("click", (event) => {
+      if (event.target === imageViewer) closeImageViewer();
+    });
+    modal.addEventListener("click", (event) => {
+      if (event.target === modal) closeModal();
+    });
+    window.addEventListener("keydown", (event) => {
+      if (event.key === "Escape") {
+        closeImageViewer();
+        closeModal();
+      }
+    });
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) entry.target.classList.add("in");
+      });
+    }, { threshold: 0.12 });
+    document.querySelectorAll(".reveal").forEach((el) => observer.observe(el));
+  </script>
+</body>
+</html>
